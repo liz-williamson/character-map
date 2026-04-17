@@ -1,0 +1,194 @@
+/* Wider modal for settings */
+.settings-modal {
+  max-width: 540px;
+}
+
+/* ── Tabs ─────────────────────────────────────────────────── */
+.settings-tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.settings-tab {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 12px 22px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+  margin-bottom: -1px;
+  letter-spacing: 0.01em;
+}
+
+.settings-tab:hover {
+  color: var(--text-primary);
+}
+
+.settings-tab--active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+/* ── Settings body ────────────────────────────────────────── */
+.settings-body {
+  min-height: 240px;
+}
+
+/* ── Type editor ──────────────────────────────────────────── */
+.type-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.type-editor-empty {
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-align: center;
+  padding: 12px 0 0;
+}
+
+/* ── Type list ────────────────────────────────────────────── */
+.type-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.type-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: border-color 0.15s;
+}
+.type-item:hover {
+  border-color: var(--border-focus);
+}
+
+.type-item--confirm {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.type-item-confirm-msg {
+  flex: 1;
+  font-size: 13px;
+  color: var(--text-primary);
+  min-width: 0;
+}
+
+.type-item-confirm-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+/* ── Color + name inputs ──────────────────────────────────── */
+.type-color-input {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 2px;
+  background: var(--bg-elevated);
+  flex-shrink: 0;
+}
+
+.type-name-input {
+  flex: 1;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 4px 6px;
+  font-size: 13px;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text-primary);
+  outline: none;
+  min-width: 0;
+}
+
+.type-name-editable:hover {
+  border-color: var(--border);
+  background: var(--bg-base);
+}
+
+.type-name-editable:focus {
+  border-color: var(--border-focus);
+  background: var(--bg-base);
+}
+
+.type-usage {
+  font-size: 11px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.type-delete-btn {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 13px;
+  padding: 2px 5px;
+  border-radius: 4px;
+  line-height: 1;
+  flex-shrink: 0;
+  transition: color 0.15s, background 0.15s;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.type-delete-btn:hover {
+  color: var(--danger);
+  background: var(--bg-hover);
+}
+
+/* ── Add form ─────────────────────────────────────────────── */
+.type-add-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 4px;
+  border-top: 1px solid var(--border);
+}
+
+.type-add-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.type-add-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.type-add-row .type-name-input {
+  background: var(--bg-elevated);
+  border-color: var(--border);
+  flex: 1;
+}
+
+.type-add-row .type-name-input:focus {
+  border-color: var(--border-focus);
+}
+
+.type-add-error {
+  font-size: 12px;
+  color: var(--danger);
+}

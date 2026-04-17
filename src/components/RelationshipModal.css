@@ -1,0 +1,58 @@
+.rel-char-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.swap-btn {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 16px;
+  padding: 7px 9px;
+  margin-bottom: 1px;
+  flex-shrink: 0;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+  line-height: 1;
+  font-family: 'DM Sans', sans-serif;
+}
+.swap-btn:hover {
+  background: var(--bg-hover);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.hint-row {
+  margin-top: -8px;
+}
+
+/* Label autocomplete suggestions */
+.label-suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  list-style: none;
+  z-index: 200;
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+.label-suggestion-item {
+  padding: 9px 14px;
+  font-size: 13px;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background 0.1s;
+}
+.label-suggestion-item:hover {
+  background: var(--bg-hover);
+  color: var(--accent);
+}

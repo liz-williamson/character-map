@@ -1,0 +1,90 @@
+.graph-canvas-wrapper {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: var(--graph-bg);
+}
+
+.graph-canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.graph-empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  pointer-events: none;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.graph-empty-ornament {
+  width: 48px;
+  height: 1px;
+  background: var(--border);
+  margin-bottom: 4px;
+  position: relative;
+}
+.graph-empty-ornament::before,
+.graph-empty-ornament::after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.5;
+}
+.graph-empty-ornament::before { left: 0; }
+.graph-empty-ornament::after  { right: 0; }
+
+.graph-empty-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 18px;
+  font-style: italic;
+  color: var(--text-heading);
+  opacity: 0.6;
+}
+
+.graph-empty p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.graph-empty strong {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.graph-fit-btn {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  z-index: 10;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 17px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  transition: color 0.15s, background 0.15s, border-color 0.15s;
+  line-height: 1;
+}
+.graph-fit-btn:hover {
+  color: var(--accent);
+  background: var(--bg-elevated);
+  border-color: var(--accent);
+}

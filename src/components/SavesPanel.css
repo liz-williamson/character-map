@@ -1,0 +1,160 @@
+.saves-modal {
+  max-width: 440px;
+}
+
+.saves-body {
+  gap: 18px;
+}
+
+/* ── Folder row ───────────────────────────────────────────── */
+.saves-folder-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.saves-folder-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.saves-folder-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-heading);
+  font-family: 'DM Sans', sans-serif;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+}
+
+.saves-no-folder {
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+/* ── Save list ────────────────────────────────────────────── */
+.saves-list-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.saves-empty {
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-style: italic;
+  text-align: center;
+  padding: 8px 0;
+}
+
+.saves-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.saves-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 12px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: border-color 0.15s;
+}
+
+.saves-item--current {
+  border-left: 3px solid var(--accent);
+  padding-left: 10px;
+}
+
+.saves-item--confirm {
+  flex-wrap: wrap;
+  gap: 8px;
+  border-color: var(--danger);
+}
+
+.saves-item-name {
+  flex: 1;
+  font-size: 13px;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.saves-item--current .saves-item-name {
+  color: var(--text-heading);
+  font-weight: 600;
+}
+
+.saves-item-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.saves-item-confirm-msg {
+  flex: 1;
+  font-size: 13px;
+  color: var(--text-primary);
+  font-family: 'DM Sans', sans-serif;
+  min-width: 0;
+}
+
+.saves-item-delete {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-secondary);
+  font-size: 11px;
+  padding: 3px 6px;
+  border-radius: 4px;
+  line-height: 1;
+  transition: color 0.15s, background 0.15s;
+  font-family: 'DM Sans', sans-serif;
+}
+.saves-item-delete:hover {
+  color: var(--danger);
+  background: var(--bg-hover);
+}
+
+/* ── Save As form ─────────────────────────────────────────── */
+.saves-as-form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+}
+
+.saves-as-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.saves-as-row input {
+  flex: 1;
+}
+
+.saves-error {
+  font-size: 12px;
+  color: var(--danger);
+}
